@@ -6,6 +6,7 @@
 * Should be able to make something based on the Greeting Card tutorial, but with a [`text` input that uses a `textarea` widget](https://h5p.org/semantics#guides-header-3) instead of an image.
 * On submission, the question would need to generate an [xapiEvent](https://h5p.org/documentation/api/H5P.XAPIEvent.html) with the submission content. 
   * Further documentation [here](https://h5p.org/documentation/x-api)
+* There's also a [question on the H5P forum about this](https://h5p.org/node/3969). If we create a new content type, we should post about it there. 
 
 # Question pools
 * <s>It looks like we could create a QuestionSet content type that is actually a [group](https://h5p.org/semantics#guides-header-7) of question instances, with a setting in the `semantics.json` for the number of questions in the set to show, and logic in `QuestionSet.js` to grab that many of the questions in the set at random and render them. </s>
