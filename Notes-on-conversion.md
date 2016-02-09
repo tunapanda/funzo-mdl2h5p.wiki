@@ -3,10 +3,10 @@
 * It looks quite easy to extend the list of supported content types in and H5P CoursePresentation, as shown [here](https://github.com/h5p/h5p-course-presentation/blob/master/semantics.json#L47-L65)
 
 # Essay questions
-* <s>Should be able to make something based on the Greeting Card tutorial, but with a [`text` input that uses a `textarea` widget](https://h5p.org/semantics#guides-header-3) instead of an image.
-* On submission, the question would need to generate an [xapiEvent](https://h5p.org/documentation/api/H5P.XAPIEvent.html) with the submission content. 
+* <s>Should be able to make something based on the Greeting Card tutorial, but with a [`text` input that uses a `textarea` widget](https://h5p.org/semantics#guides-header-3) instead of an image.</s>
+* <s>On submission, the question would need to generate an [xapiEvent](https://h5p.org/documentation/api/H5P.XAPIEvent.html) with the submission content. </s>
   * Further documentation [here](https://h5p.org/documentation/x-api)
-* There's also a [question on the H5P forum about this](https://h5p.org/node/3969). If we create a new content type, we should post about it there. </s>
+* <s>There's also a [question on the H5P forum about this](https://h5p.org/node/3969). If we create a new content type, we should post about it there. </s>
 * This project has been started and [has a repo](https://github.com/tunapanda/h5p-essayquestion). The forum post mentioned above [has been updated](https://h5p.org/comment/3729#comment-3729) with a link to it. 
 
 # Question pools
