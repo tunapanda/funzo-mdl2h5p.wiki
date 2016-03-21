@@ -16,5 +16,5 @@
 # Wordpress
 Once a .H5P has been uploaded, even though a `content.json` appears in the subdirectory of `wordpress/wp-content/uploads/h5p/content/` that is created for the module, the actual text seems to be loaded into the database (haven't checked the DB, but modifications to `content.json` don't affect what is displayed in WP, and if you add a distinct string to the module via the WP interface and then grep for it in the filesystem there are no matches). What you *can* find and manipulate directly through the FS are: 
 
-* Content files (images, videos, etc), which are stored in `wordpress/wp-content/uploads/h5p/content/MODULE_ID/...`, and the library.js files
+* Content files (images, videos, etc), which are stored in `wordpress/wp-content/uploads/h5p/content/MODULE_ID/...`
 * Content type js, css, etc, which are stored in `wordpress/wp-content/uploads/h5p/libraries/`
